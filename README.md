@@ -191,5 +191,5 @@ I was also involved in the implementation of solutions for e-commerce, like inte
 </p>
 <h3 align='left'>GitHub stats:</h3>
 
-[![Anurag's GitHub stats](https://github-readme-stats-theta-lime-94.vercel.app/api?username=dvantage&hide=discussions_started,discussions_answered,prs,prs_merged,prs_merged_percentage&include_all_commits=true&bg_color=0d1117&text_color=ffffff&title_color=41b883&hide_border=true&hide_title=true)](https://github.com/dvantage)
+[![Anurag's GitHub stats](https://github-readme-stats-theta-lime-94.vercel.app/api?username=dvantage&hide=stars,contribs,discussions_started,discussions_answered,prs,prs_merged,prs_merged_percentage&show=commits_current_year&include_all_commits=true&bg_color=0d1117&text_color=ffffff&title_color=41b883&hide_border=true&hide_title=true)](https://github.com/dvantage)
 
