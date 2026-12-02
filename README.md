@@ -3,15 +3,20 @@
 ![2020-04-15 06 42 00 1](https://user-images.githubusercontent.com/5517858/142152593-ac75b329-daac-49bc-b6e7-2a2ede209d45.jpg)
 
 
-I am enthusiastic software architect, system administrator and DevOps with over 12 years of experience in frontend and backend development. Total experience in programming for almost 17 years.
+I'm a software architect and DevOps engineer with 20 years in development.
 
-I can design projects from scratch or carry out a global update of the entire codebase.
-I do not like being an old man and I am constantly studying and implementing new technologies in projects in order to increase the quality of development, productivity and other parameters.
+I can design projects from scratch or modernize an entire legacy codebase.
+Falling behind is not for me, so I keep learning new technologies and bring them into projects to raise development quality and productivity.
 
-Stack of technologies that I often use: Typescript, NodeJS, Postgres, MondoDB, Redis, RabbitMQ, NATS, gRPC, SSE (Server-sent events), Nginx, PM2.
+My main stack:
+- Backend: TypeScript, Node.js
+- Databases: PostgreSQL, CockroachDB, MongoDB, Redis
+- Messaging and transport: RabbitMQ, NATS, gRPC, SSE (Server-Sent Events), Socket.IO
+- Infrastructure: Docker, Nginx, HAProxy, PM2, Grafana
+- Cloud: Hetzner Cloud, Cloudflare (Workers, Durable Objects, R2), Amazon S3
 
-At my current job I am a software architect, system administrator and DevOps. I design codebase (based on NestJS) with microservices (RabbitMQ, NATS and gRPC as transport) and databases (Postgres, MongoDB, Redis), implement CI/CD via GitHub and GitLab, manage Nginx and LiteSpeed.
-I was also involved in the implementation of solutions for e-commerce, like integration with services such as PayPal, Stripe, Payoneer and TripleA (crypto).
+At my current job I am the CTO and lead software architect, also responsible for system administration and DevOps. My work there covers the architecture of a NestJS codebase with microservices (RabbitMQ, NATS and gRPC as transport) and databases (PostgreSQL, MongoDB, Redis), CI/CD in GitHub and GitLab, and the Nginx and LiteSpeed setup.
+E-commerce integrations I have built: PayPal, Stripe, Payoneer and TripleA (crypto).
 
 <h3 align='left'>Connect with me:</h3>
 <p align='left'>
@@ -191,5 +196,5 @@ I was also involved in the implementation of solutions for e-commerce, like inte
 </p>
 <h3 align='left'>GitHub stats:</h3>
 
-[![Anurag's GitHub stats](https://github-readme-stats-theta-lime-94.vercel.app/api?username=dvantage&hide=stars,contribs,discussions_started,discussions_answered,prs,prs_merged,prs_merged_percentage&show=commits_current_year&include_all_commits=true&bg_color=0d1117&text_color=ffffff&title_color=41b883&hide_border=true&hide_title=true)](https://github.com/dvantage)
+[![GitHub stats](https://github-readme-stats-theta-lime-94.vercel.app/api?username=dvantage&hide=stars,contribs,discussions_started,discussions_answered,prs,prs_merged,prs_merged_percentage&show=commits_current_year&include_all_commits=true&bg_color=0d1117&text_color=ffffff&title_color=41b883&hide_border=true&hide_title=true)](https://github.com/dvantage)
 
